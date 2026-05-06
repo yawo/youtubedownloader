@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.env/
+
+# Downloads
+downloads/
+*.mp3
+*.webm
+*.webp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+download.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
